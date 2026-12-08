@@ -6,6 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
     <EnableDefaultApplicationDefinition>false</EnableDefaultApplicationDefinition>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
   </PropertyGroup>
 
   <ItemGroup>
@@ -19,6 +20,7 @@
     <ApplicationDefinition Include="..\Vue\App.xaml">
       <Link>App.xaml</Link>
     </ApplicationDefinition>
+    <Compile Include="*.cs" />
     <Compile Include="..\Controller\*.cs" />
     <Page Include="..\Vue\*.xaml">
       <Link>%(Filename)%(Extension)</Link>
